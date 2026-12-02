@@ -36,7 +36,6 @@ jacoco_workdirs_fix/
 pipeline_logs/
 
 # === DATA FILES ===
-*.csv
 *.pkl
 *.tsv
 *.json.bak
